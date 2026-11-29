@@ -205,11 +205,12 @@ const apps = [
     icon: "security",
     type: "app",
   },
-  {
+    {
     name: "Spotify",
     icon: "spotify",
     type: "app",
-    action: "SPOTIFY",
+    action: "EXTERNAL",
+    payload: "https://spotify.com",
   },
   {
     name: "Sharepoint",
