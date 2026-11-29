@@ -300,7 +300,7 @@ const apps = [
     type: "app",
     action: "DISCORD",
   },
-   {
+     {
     name: "EspacioAPK",
     icon: "store",
     type: "app",
@@ -360,30 +360,37 @@ const apps = [
     name: "Roblox",
     icon: "store",
     type: "app",
-    action: "EXTERNAL",
-    payload: "https://now.gg",
+    data: {
+      type: "iframe",
+      url: "https://now.gg",
+    },
   },
   {
     name: "Brawl Stars",
     icon: "store",
     type: "app",
-    action: "EXTERNAL",
-    payload: "https://now.gg",
+    data: {
+      type: "iframe",
+      url: "https://now.gg",
+    },
   },
   {
     name: "Clash Royale",
     icon: "store",
     type: "app",
-    action: "EXTERNAL",
-    payload: "https://now.gg",
+    data: {
+      type: "iframe",
+      url: "https://now.gg",
+    },
   },
   {
     name: "Among Us",
     icon: "store",
     type: "app",
-    action: "EXTERNAL",
-    payload: "https://now.gg",
-  },
+    data: {
+      type: "iframe",
+      url: "https://now.gg",
+    },
 ];
 
 for (let i = 0; i < installed.length; i++) {
