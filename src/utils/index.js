@@ -20,6 +20,18 @@ var { taskbar, desktop, pinned, recent } = {
     "Github",
     "Spotify",
     "Buy me a coffee",
+        "EspacioAPK",
+    "PvZ Fusion",
+    "Minecraft APK",
+    "Geometry Dash",
+    "Hollow Knight",
+    "Poppy Playtime 1",
+    "Poppy Playtime 2",
+    "Poppy Playtime 4",
+    "Roblox",
+    "Brawl Stars",
+    "Clash Royale",
+    "Among Us",
   ],
   pinned: (localStorage.getItem("pinned") &&
     JSON.parse(localStorage.getItem("pinned"))) || [
