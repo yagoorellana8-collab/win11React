@@ -32,6 +32,8 @@ var { taskbar, desktop, pinned, recent } = {
     "Brawl Stars",
     "Clash Royale",
     "Among Us",
+        "Cuphead",
+    "Ajedrez",
   ],
   pinned: (localStorage.getItem("pinned") &&
     JSON.parse(localStorage.getItem("pinned"))) || [
