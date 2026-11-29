@@ -1,3 +1,4 @@
+
 export const gene_name = () =>
   Math.random().toString(36).substring(2, 10).toUpperCase();
 
@@ -418,25 +419,6 @@ const apps = [
       url: "https://turbowarp.org",
     },
       {
-    name: "Cuphead",
-    icon: "store",
-    type: "app",
-    action: "CUPHEAD_WEB",
-    data: {
-      type: "iframe",
-      url: "https://turbowarp.org",
-    },
-  },
-  {
-    name: "Ajedrez",
-    icon: "store",
-    type: "app",
-    action: "CHESS_WEB",
-    data: {
-      type: "iframe",
-      url: "https://lichess.org",
-    },
-    {
     name: "Cuphead",
     icon: "store",
     type: "app",
