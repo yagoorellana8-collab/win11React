@@ -417,6 +417,44 @@ const apps = [
       type: "iframe",
       url: "https://turbowarp.org",
     },
+      {
+    name: "Cuphead",
+    icon: "store",
+    type: "app",
+    action: "CUPHEAD_WEB",
+    data: {
+      type: "iframe",
+      url: "https://turbowarp.org",
+    },
+  },
+  {
+    name: "Ajedrez",
+    icon: "store",
+    type: "app",
+    action: "CHESS_WEB",
+    data: {
+      type: "iframe",
+      url: "https://lichess.org",
+    },
+    {
+    name: "Cuphead",
+    icon: "store",
+    type: "app",
+    action: "CUPHEAD_WEB",
+    data: {
+      type: "iframe",
+      url: "https://turbowarp.org",
+    },
+  },
+  {
+    name: "Ajedrez",
+    icon: "store",
+    type: "app",
+    action: "CHESS_WEB",
+    data: {
+      type: "iframe",
+      url: "https://lichess.org",
+    },
 ];
 
 for (let i = 0; i < installed.length; i++) {
