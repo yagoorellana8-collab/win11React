@@ -302,16 +302,16 @@ const apps = [
     type: "app",
     action: "DISCORD",
   },
-    {
+  {
     name: "EspacioAPK",
-    icon: "store",
+    icon: "espacioapk",
     type: "app",
     action: "EXTERNAL",
     payload: "https://espacioapk.com",
   },
   {
     name: "PvZ Fusion",
-    icon: "store",
+    icon: "pvzfusion",
     type: "app",
     action: "PVZ_FUSION",
     data: {
@@ -321,7 +321,7 @@ const apps = [
   },
   {
     name: "Minecraft APK",
-    icon: "store",
+    icon: "minecraftweb",
     type: "app",
     action: "MINECRAFT_WEB",
     data: {
@@ -331,7 +331,7 @@ const apps = [
   },
   {
     name: "Geometry Dash",
-    icon: "store",
+    icon: "geometrydash",
     type: "app",
     action: "GEOMETRY_DASH",
     data: {
@@ -341,7 +341,7 @@ const apps = [
   },
   {
     name: "Hollow Knight",
-    icon: "store",
+    icon: "hollowknight",
     type: "app",
     action: "HOLLOW_KNIGHT",
     data: {
@@ -351,7 +351,7 @@ const apps = [
   },
   {
     name: "Poppy Playtime 1",
-    icon: "store",
+    icon: "poppy1",
     type: "app",
     action: "POPPY_1",
     data: {
@@ -361,7 +361,7 @@ const apps = [
   },
   {
     name: "Poppy Playtime 2",
-    icon: "store",
+    icon: "poppy2",
     type: "app",
     action: "POPPY_2",
     data: {
@@ -371,7 +371,7 @@ const apps = [
   },
   {
     name: "Poppy Playtime 4",
-    icon: "store",
+    icon: "poppy4",
     type: "app",
     action: "POPPY_4",
     data: {
@@ -381,7 +381,7 @@ const apps = [
   },
   {
     name: "Roblox",
-    icon: "store",
+    icon: "robloxweb",
     type: "app",
     action: "ROBLOX_WEB",
     data: {
@@ -391,7 +391,7 @@ const apps = [
   },
   {
     name: "Brawl Stars",
-    icon: "store",
+    icon: "brawlstars",
     type: "app",
     action: "BRAWL_STARS",
     data: {
@@ -401,7 +401,7 @@ const apps = [
   },
   {
     name: "Clash Royale",
-    icon: "store",
+    icon: "clashroyale",
     type: "app",
     action: "CLASH_ROYALE",
     data: {
@@ -411,16 +411,17 @@ const apps = [
   },
   {
     name: "Among Us",
-    icon: "store",
+    icon: "amongus",
     type: "app",
     action: "AMONG_US",
     data: {
       type: "iframe",
       url: "https://turbowarp.org",
     },
-      {
+  },
+  {
     name: "Cuphead",
-    icon: "store",
+    icon: "cuphead",
     type: "app",
     action: "CUPHEAD_WEB",
     data: {
@@ -430,13 +431,14 @@ const apps = [
   },
   {
     name: "Ajedrez",
-    icon: "store",
+    icon: "ajedrez",
     type: "app",
     action: "CHESS_WEB",
     data: {
       type: "iframe",
       url: "https://lichess.org",
     },
+  },
 ];
 
 for (let i = 0; i < installed.length; i++) {
