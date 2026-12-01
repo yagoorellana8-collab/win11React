@@ -316,7 +316,7 @@ const apps = [
     action: "PVZ_FUSION",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+     url: "https://turbowarp.org/807023495/embed",
     },
   },
   {
@@ -326,7 +326,7 @@ const apps = [
     action: "MINECRAFT_WEB",
     data: {
       type: "iframe",
-      url: "https://minecraft.net",
+      url: "https://classic.minecraft.net/",
     },
   },
   {
@@ -336,7 +336,7 @@ const apps = [
     action: "GEOMETRY_DASH",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/239453427/embed",
     },
   },
   {
@@ -346,7 +346,7 @@ const apps = [
     action: "HOLLOW_KNIGHT",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/859085013/embed",
     },
   },
   {
@@ -356,7 +356,7 @@ const apps = [
     action: "POPPY_1",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/620080150/embed",
     },
   },
   {
@@ -366,7 +366,7 @@ const apps = [
     action: "POPPY_2",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/686353248/embed",
     },
   },
   {
@@ -376,7 +376,7 @@ const apps = [
     action: "POPPY_4",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/623195398/embed",
     },
   },
   {
@@ -386,7 +386,7 @@ const apps = [
     action: "ROBLOX_WEB",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/1033151399/embed",
     },
   },
   {
@@ -396,7 +396,7 @@ const apps = [
     action: "BRAWL_STARS",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/1297035712/embed",
     },
   },
   {
@@ -406,7 +406,7 @@ const apps = [
     action: "CLASH_ROYALE",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/113864313/embed",
     },
   },
   {
@@ -416,7 +416,7 @@ const apps = [
     action: "AMONG_US",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/945855680/embed",
     },
   },
   {
@@ -426,7 +426,7 @@ const apps = [
     action: "CUPHEAD_WEB",
     data: {
       type: "iframe",
-      url: "https://turbowarp.org",
+      url: "https://turbowarp.org/762918600/embed",
     },
   },
   {
@@ -436,7 +436,7 @@ const apps = [
     action: "CHESS_WEB",
     data: {
       type: "iframe",
-      url: "https://lichess.org",
+      url: "https://lichess.org/analysis/frame?theme=green&bg=dark",
     },
   },
 ];
